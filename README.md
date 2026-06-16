@@ -1,16 +1,33 @@
-## Hi there 👋
+# Hi, I'm Pushkar 👋
 
-<!--
-**Pushkarbuilds/Pushkarbuilds** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 B.Tech AIML Student at SRMIST
 
-Here are some ideas to get you started:
+🤖 Aspiring AI Engineer
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+💻 Learning Full Stack Development
+
+## Current Focus
+
+* Python
+* DSA
+* Machine Learning
+* Web Development
+
+## Goals
+
+* Build AI-powered web applications
+* Become placement-ready by 2027
+* Get internships in AI or Full Stack
+
+## Interests
+
+* AI
+* Full Stack Development
+* Anime & Manga
+* Gaming
+* Drawing
+
+## Connect With Me
+
+* LinkedIn
+* GitHub

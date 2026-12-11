@@ -8,7 +8,7 @@
 
 ## Current Focus
 
-* Python
+* Java
 * DSA
 * Machine Learning
 * Web Development
